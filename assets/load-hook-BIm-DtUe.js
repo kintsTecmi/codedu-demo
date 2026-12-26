@@ -1,1 +1,0 @@
-import{i}from"./md-DSBk_RQB.js";async function t(t,n,r,e){if(!t.ascii&&!n.loadAscii)return;let a=t[i];a&&!e.has(t)&&e.set(t,await a());let o=t.ascii?.bind(t)??r.hook;if(o||!n.loadAscii)return o;let s=await n.loadAscii();if(typeof s!=`function`)throw TypeError(`The ascii entry of "${n.id}" has no ascii function`);return r.hook=s,s}export{t as loadAscii};
